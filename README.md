@@ -18,5 +18,5 @@ A user-friendly website designed to simplify library management and provide easy
 - MySQL
 - XAMPP
 
-## Project Type
-Frontend Web Development Project
+## Author
+Sneha Tandel
