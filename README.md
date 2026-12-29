@@ -11,11 +11,12 @@ A user-friendly website designed to simplify library management and provide easy
 - Easy navigation
 
 ## Technologies Used
-- HTML5 – Website structure
-- CSS3 – Styling and layout
-- JavaScript – Interactive functionality
-- Canva – UI design
-- GitHub – Code hosting and version control
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- XAMPP
 
-## 👩‍💻 Project Type
+## Project Type
 Frontend Web Development Project
